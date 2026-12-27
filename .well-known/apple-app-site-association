@@ -1,0 +1,19 @@
+{
+ "applinks": {
+  "details": [
+   {
+    "appIDs": [
+     "VC3UP5CXXM.com.tomoliphant.tickletrongame"
+    ],
+    "components": [
+     {
+      "/": "/daily"
+     },
+     {
+      "/": "/daily/*"
+     }
+    ]
+   }
+  ]
+ }
+}

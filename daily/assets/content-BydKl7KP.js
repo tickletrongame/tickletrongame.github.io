@@ -1,0 +1,1 @@
+var e={"story-end":12,"works-gift":12,"home-wake":10,"home-sunrise":12,"home-evening":8},t=t=>e[t]??6;export{t};
