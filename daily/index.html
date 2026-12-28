@@ -5,22 +5,30 @@
 
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
-    <meta name="theme-color" content="#fff6e4" />
+    <meta name="theme-color" content="#fff6e4" media="(prefers-color-scheme: light)" />
     <link rel="icon" href="./favicon.ico" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="theme-color" content="#2a1c2d" media="(prefers-color-scheme: dark)" />
     <title>Tickletron Daily Garden</title>
     <meta name="description" content="One small puzzle a day. Roll the robot, tickle every flower awake, and share how you did. Free, in your browser." />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tickletrongame.github.io/daily/" />
+    <meta property="og:image" content="https://tickletrongame.github.io/img/share.jpg" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="500" />
+    <meta property="og:image:alt" content="Tickletron and Tinytron among laughing flowers" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:title" content="Tickletron Daily Garden" />
     <meta property="og:description" content="One small puzzle a day. Tickle every flower awake!" />
-    <script type="module" crossorigin src="./assets/index-rbdnyX_E.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DnV93Hmt.css">
+    <script type="module" crossorigin src="./assets/index-hEtHTy4u.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D-25HtZC.css">
   </head>
   <body>
-    <main id="app">
-      <!-- Shown until the first screen replaces it. -->
-      <div style="height: 100%; display: grid; place-items: center; background: linear-gradient(#bfe6f2, #e9f3c4 45%, #8cc455)">
-        <img src="./apple-touch-icon.png" alt="Tickletron is loading" width="140" height="140" style="border-radius: 32px" />
-      </div>
-    </main>
+    <main id="app"></main>
+    <!-- The same picture as the launch screen of the apps, in the same place, until src/main.ts has the title screen ready under it. -->
+    <div id="splash" style="position: fixed; inset: 0; z-index: 99; pointer-events: none; display: grid; place-items: center; background: linear-gradient(#bfe6f2, #e9f3c4 45%, #8cc455)">
+      <img src="./apple-touch-icon.png" alt="Tickletron is loading" width="140" height="140" style="border-radius: 32px" />
+    </div>
   </body>
 </html>
