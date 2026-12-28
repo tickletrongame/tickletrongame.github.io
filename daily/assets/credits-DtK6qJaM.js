@@ -1,4 +1,4 @@
-import{n,r}from"./index-FxV6M6B3.js";var e=`The MIT License
+import{n,r}from"./index-CXVMWFTM.js";var e=`The MIT License
 
 Copyright © 2010-2026 three.js authors
 
