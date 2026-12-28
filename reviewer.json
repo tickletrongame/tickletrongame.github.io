@@ -1,0 +1,5 @@
+{
+  "ios": { "enabled": false, "builds": [] },
+  "mac": { "enabled": false, "builds": [] },
+  "android": { "enabled": false, "builds": [] }
+}
