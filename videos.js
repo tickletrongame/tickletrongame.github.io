@@ -1,0 +1,3 @@
+(function(){var frame=null,link=null;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.film');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();
+if(frame)frame.replaceWith(link);link=a;frame=document.createElement('iframe');frame.title=a.getAttribute('aria-label');frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
+frame.src='https://www.youtube-nocookie.com/embed/'+(matchMedia('(orientation: portrait)').matches?a.dataset.tall:a.dataset.wide)+'?autoplay=1&playsinline=1&rel=0&hl='+document.documentElement.lang;a.replaceWith(frame);frame.focus()})})();
