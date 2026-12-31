@@ -7,7 +7,8 @@
    "namespace": "android_app",
    "package_name": "com.tomoliphant.tickletron",
    "sha256_cert_fingerprints": [
-    "B5:C6:A3:41:F8:74:40:CC:CE:D4:BC:3C:C0:B8:13:8F:98:3F:FA:78:3F:42:CD:F5:00:5C:92:06:F0:58:A7:DD"
+    "B5:C6:A3:41:F8:74:40:CC:CE:D4:BC:3C:C0:B8:13:8F:98:3F:FA:78:3F:42:CD:F5:00:5C:92:06:F0:58:A7:DD",
+    "97:86:D8:A1:04:E8:82:B3:81:E1:EB:E0:22:B4:5F:6D:4F:6E:D1:ED:73:6E:5A:2B:70:35:8B:DD:D6:B4:74:96"
    ]
   }
  }
