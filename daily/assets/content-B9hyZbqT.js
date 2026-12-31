@@ -1,0 +1,1 @@
+var e={1:`Gardens`,2:`The Works`,3:`The Way Home`},t={"story-end":12,"works-salute":7,"works-gift":12,"home-wake":10,"home-sunrise":12,"home-evening":8},n=e=>t[e]??6;export{n,e as t};
